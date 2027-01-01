@@ -1,0 +1,25 @@
+# Environment & secrets
+.env
+.env.*
+!.env.example
+
+# SQLite data & WAL files
+*.db
+*.db-shm
+*.db-wal
+*.sqlite3
+
+# Python
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# TLS local certs (e.g., mkcert)
+*.pem
+*.key
+*.crt
+
+# macOS
+.DS_Store
